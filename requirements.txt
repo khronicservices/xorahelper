@@ -1,0 +1,5 @@
+discord.py==2.7.1
+aiohttp>=3.10,<4
+python-chess>=1.999,<2
+python-dotenv>=1.0,<2
+Pillow>=10.4,<13
